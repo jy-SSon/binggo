@@ -1,0 +1,11 @@
+I cannot directly open a web browser on your system from this environment.
+
+However, you can open the `index.html` file in your default web browser by running the following command in your terminal:
+
+`start index.html` (for Windows)
+or
+`open index.html` (for macOS)
+or
+`xdg-open index.html` (for Linux)
+
+Please run this command in your terminal to start the Bingo game.

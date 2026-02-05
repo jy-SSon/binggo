@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bingo Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Bingo Game</h1>
+        <div class="controls">
+            <button id="newGameBtn">New Game</button>
+            <button id="callNumberBtn">Call Number</button>
+        </div>
+        <div class="called-number-display">
+            Called Number: <span id="calledNumber">--</span>
+        </div>
+        <div id="bingoCard" class="bingo-card">
+            <!-- Bingo card cells will be generated here by JavaScript -->
+        </div>
+        <div id="message" class="message"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
